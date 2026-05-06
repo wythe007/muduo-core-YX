@@ -1,0 +1,136 @@
+[INFO]2026/04/28 14:38:04 : func=updateChannel => fd=4 events=3 index=-1
+
+[INFO]2026/04/28 14:38:04 : func=updateChannel => fd=8 events=3 index=-1
+
+[INFO]2026/04/28 14:38:04 : EventLoop 0x786ac3ffeb90 start looping
+
+[INFO]2026/04/28 14:38:04 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:04 : func=updateChannel => fd=10 events=3 index=-1
+
+[INFO]2026/04/28 14:38:04 : EventLoop 0x786ac37fdb90 start looping
+
+[INFO]2026/04/28 14:38:04 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:04 : func=updateChannel => fd=12 events=3 index=-1
+
+[INFO]2026/04/28 14:38:04 : EventLoop 0x786ac2ffcb90 start looping
+
+[INFO]2026/04/28 14:38:04 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:04 : func=updateChannel => fd=6 events=3 index=-1
+
+[INFO]2026/04/28 14:38:04 : EventLoop 0x7ffcc5062cb0 start looping
+
+[INFO]2026/04/28 14:38:04 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:14 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:14 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:14 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:14 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:24 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:24 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:24 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:24 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:24 : 1 events happend
+
+[INFO]2026/04/28 14:38:24 : channel handleEvent revents:1
+
+[INFO]2026/04/28 14:38:24 : TcpServer::newConnection [EchoServer] - new connection [EchoServer-127.0.0.1:8080#1] from 127.0.0.1:49534
+
+[INFO]2026/04/28 14:38:24 : TcpConnection::ctor[EchoServer-127.0.0.1:8080#1] at fd=13
+
+[INFO]2026/04/28 14:38:24 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:24 : 1 events happend
+
+[INFO]2026/04/28 14:38:24 : channel handleEvent revents:1
+
+[INFO]2026/04/28 14:38:24 : func=updateChannel => fd=13 events=3 index=-1
+
+[INFO]2026/04/28 14:38:24 : Connection UP : 127.0.0.1:49534
+[INFO]2026/04/28 14:38:24 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:34 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:34 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:34 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:34 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:35 : 1 events happend
+
+[INFO]2026/04/28 14:38:35 : channel handleEvent revents:1
+
+[INFO]2026/04/28 14:38:35 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:44 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:44 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:44 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:45 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:53 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:53 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:38:53 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:54 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:58 : 1 events happend
+
+[INFO]2026/04/28 14:38:58 : channel handleEvent revents:1
+
+[INFO]2026/04/28 14:38:58 : TcpConnection::handleClose fd=13 state=2
+
+[INFO]2026/04/28 14:38:58 : func=updateChannel => fd=13 events=0 index=1
+
+[INFO]2026/04/28 14:38:58 : Connection DOWN : 127.0.0.1:49534
+[INFO]2026/04/28 14:38:58 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:58 : 1 events happend
+
+[INFO]2026/04/28 14:38:58 : channel handleEvent revents:1
+
+[INFO]2026/04/28 14:38:58 : TcpServer::removeConnectionInLoop [EchoServer] - connection EchoServer-127.0.0.1:8080#1
+
+[INFO]2026/04/28 14:38:58 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:38:58 : 1 events happend
+
+[INFO]2026/04/28 14:38:58 : channel handleEvent revents:1
+
+[INFO]2026/04/28 14:38:58 : func=removeChannel => fd=13
+
+[INFO]2026/04/28 14:38:58 : TcpConnection::dtor[EchoServer-127.0.0.1:8080#1] at fd=13 state=0
+
+[INFO]2026/04/28 14:38:58 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:39:03 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:39:03 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:39:08 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:39:08 : func=poll => fd total count:2
+
+[INFO]2026/04/28 14:39:13 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:39:13 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:39:18 : func=poll => fd total count:1
+
+[INFO]2026/04/28 14:39:18 : func=poll => fd total count:2
+

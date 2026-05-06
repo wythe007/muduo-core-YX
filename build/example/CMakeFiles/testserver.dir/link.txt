@@ -1,0 +1,1 @@
+/usr/bin/c++ -rdynamic CMakeFiles/testserver.dir/testserver.cc.o -o ../../example/testserver  -Wl,-rpath,/home/wythe/projects/muduo-core-main/lib ../../lib/libmuduo_core.so -lpthread 
